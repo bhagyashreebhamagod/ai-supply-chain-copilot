@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# --- Env files ---
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# --- Node / Frontend ---
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+
+# --- Docker ---
+*.pid
+
+# --- OS / Editors ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
